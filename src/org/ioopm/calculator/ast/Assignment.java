@@ -14,7 +14,7 @@ public class Assignment extends Binary {
         return 10;
     }
 
-    public SymbolicExpression eval(Environment vars){
+    public SymbolicExpression eval(Environment vars) {
         SymbolicExpression lhs_eval = this.getLhs().eval(vars);
 
         if (this.getRhs() instanceof NamedConstant) {
