@@ -33,6 +33,7 @@ public abstract class Binary extends SymbolicExpression {
         }
     }
 
+    @Override
     public int hashCode() { 
         return this.getName().hashCode() + this.lhs.hashCode() + this.rhs.hashCode(); 
     }

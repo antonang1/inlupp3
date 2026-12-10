@@ -9,6 +9,7 @@ public class Assignment extends Binary {
         return "=";
     }
 
+    @Override
     public int getPriority() {
         return 10;
     }
