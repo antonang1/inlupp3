@@ -17,6 +17,11 @@ public class Constant extends Atom {
         return this.value;
     }
 
+    @Override
+    public int hashCode() {
+        return Double.hashCode(this.value + 0.0); // +0.0 för att undvika -0.0 och 0.0 som olika hashkoder
+    }
+
     @Override // för att equals() finns redan i superklassen Object.
     public boolean equals(Object other) {
         if (other instanceof Constant) {
