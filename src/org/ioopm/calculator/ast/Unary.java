@@ -12,6 +12,10 @@ public abstract class Unary extends SymbolicExpression {
 
     public String toString() { return this.getName() + "(" + this.argument.toString() + ")"; }
 
+    public int hashCode() {
+        return this.getName().hashCode() + this.argument.hashCode();
+    }
+
     @Override
     public boolean equals(Object other)
     {
